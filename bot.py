@@ -1,6 +1,5 @@
 from telegram import Update
-from telegram.ext import ApplicationBuilder, Command>
-import os
+from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 TOKEN = os.getenv("BOT_TOKEN")
 
